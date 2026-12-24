@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shengzhuang Li’s research interests in generative vision, image editing and video generation.">
+  <title>Shengzhuang Li</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle fill='%23df5533' cx='28' cy='13' r='10'/%3E%3Cpath d='M1 31Q13 8 27 24T48 23V43H1Z' fill='%2315363b'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink:#122e31; --body:#3e5152; --paper:#fcfbf6; --accent:#b44022;
+      --line:#d6dcd5; --serif:Georgia, 'Times New Roman', 'Songti SC', serif;
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--ink);
+      font:100%/1.66 -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      -webkit-font-smoothing:antialiased }
+    main, header, footer { width:min(84%, 1080px); margin:auto }
+    header, nav, .language, footer, a, .section-title { display:flex; align-items:center }
+    header, footer { justify-content:space-between }
+    header { height:94px; border-bottom:1px solid var(--line) }
+    nav { gap:24px; font-weight:500; font-size:15px }
+    a, button { color:inherit; text-decoration:none }
+    a { gap:6px }
+    button { display:inline-block; background:none; border:none; padding:8px 4px;
+      font:inherit; cursor:pointer }
+    a:hover, button:hover, button[aria-pressed="true"] { color:var(--accent) }
+    :focus-visible { outline:2px solid var(--accent); outline-offset:4px }
+    ::selection { color:#172e2d; background:#ffd6b8 }
+    .language { gap:8px; padding-right:20px; border-right:1px solid var(--line);
+      font-size:14px; height:18px }
+    .language span { font-weight:400; color:#8b9791 }
+    [hidden], html:lang(en) [lang="zh-Hans"], html:lang(zh) [lang="en"] { display:none }
+    h1,h2,h3,p { margin:0 }
+    h1,h2,h3 { font:normal 1em/1.15 var(--serif) }
+    .intro { display:grid; grid-template-columns:54% 46%; align-items:center;
+      padding:clamp(40px, 4.2vw, 62px) 0; position:relative }
+    .bio { z-index:1 }
+    h1 { font-size:clamp(48px,5.55vw,77px); font-weight:400; letter-spacing:-.046em;
+      line-height:1.09; margin:0 0 25px -.044em }
+    p { color:var(--body); text-wrap:pretty }
+    .bio p { max-width:min(25em,92%); font-size:clamp(17px,1.48vw,20px); line-height:1.65 }
+    .landscape { width:104%; margin-left:0; display:block }
+    .section-title { gap:24px; margin-bottom:40px }
+    .section-title::after { content:""; flex:1; height:1px; background:var(--line) }
+    h2 { font-size:clamp(27px,2.6vw,34px); letter-spacing:-.034em }
+    .interests { display:grid; grid-template-columns:repeat(3,1fr); gap:6% }
+    .symbol { width:53px; height:44px; fill:none; stroke:#205657; stroke-width:1.4;
+      stroke-linejoin:round; stroke-linecap:round; display:block; margin-bottom:19px }
+    .highlight { fill:#df5b38; stroke:none }
+    h3 { font-size:clamp(22px,1.9vw,26px); letter-spacing:-.025em; margin-bottom:12px }
+    .interests p { font-size:16px; line-height:1.68 }
+    footer { margin-top:clamp(60px,7vw,98px); padding:22px 0 32px;
+      border-top:1px solid var(--line); color:#596b69; font-size:13px }
+    html:lang(zh) h2, html:lang(zh) h3 { letter-spacing:.03em }
+    html:lang(zh) p { line-height:1.9; max-width:24em; letter-spacing:.025em }
+    @media(max-width:940px) {
+      main,header,footer { width:88% }
+      .intro { grid-template-columns:56% 44% }
+      .interests { gap:4% }
+      .bio p { max-width:23em }
+      .interests p { font-size:15px }
+    }
+    @media(max-width:750px) {
+      main,header,footer { width:min(87%,530px) }
+      header { height:70px }
+      header>svg { width:43px }
+      nav { gap:15px; font-size:14px }
+      .language { padding-right:12px; font-size:13px; gap:5px }
+      .intro { display:block; padding:55px 0 35px }
+      h1 { font-size:clamp(36px,11vw,58px); margin-bottom:18px }
+      .bio p { font-size:17px; max-width:none }
+      .landscape { width:100%; max-width:430px; margin:29px auto 0 }
+      .interests { display:block }
+      .interests article { display:grid; grid-template-columns:48px 1fr; gap:8px 16px }
+      article+article { margin-top:30px }
+      .symbol { width:44px; height:37px; grid-row:span 2; margin:1px 0 0 }
+      .section-title { gap:16px; margin-bottom:30px }
+      h3 { margin:0; font-size:22px }
+      footer { margin-top:48px }
+    }
+    @media print {
+      body { background:white }
+      main,header,footer { width:100% }
+      .language { display:none }
+      .intro { padding:42px 0 }
+      footer { margin-top:42px }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 56 42" width="51" height="42" aria-hidden="true">
+    <circle cx="34" cy="11" r="7.6" fill="#df5b38"/>
+    <g fill="none" stroke="#173f42" stroke-width="2.4" stroke-linecap="round">
+      <path d="M2 22Q12 7 25 19T54 17"/>
+      <path d="M2 28Q12 13 25 25T54 23"/>
+      <path d="M2 34Q12 19 25 31T54 29"/>
+    </g>
+  </svg>
+  <nav aria-label="Language and GitHub">
+    <div class="language" hidden>
+      <button data-locale="en" aria-label="English" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button data-locale="zh-Hans" aria-label="简体中文" aria-pressed="false">中文</button>
+    </div>
+    <a href="https://github.com/wenjiushixiaomaomi">GitHub
+      <svg viewBox="0 0 16 16" aria-hidden="true" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 13 13 3M4 3H13V12"/>
+      </svg>
+    </a>
+  </nav>
+</header>
+<main>
+  <section class="intro" aria-labelledby="name">
+    <div class="bio">
+      <h1 id="name">Shengzhuang Li</h1>
+      <p lang="en">I work on generative models for images and video. I’m particularly interested in keeping characters recognizable across changes in pose, visual style and setting.</p>
+      <p lang="zh-Hans">我关注图像与视频生成中的角色一致性。换个姿势，换种画风，甚至换个场景，怎样才能让人一眼认出同一个角色？</p>
+    </div>
+    <svg class="landscape" viewBox="0 0 520 380" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="sun" x2="0" y2="1">
+          <stop stop-color="#dc4d2f"/><stop offset="1" stop-color="#ff9e65"/>
+        </linearGradient>
+        <linearGradient id="mist" x2="0" y2="1">
+          <stop offset=".6" stop-color="white"/><stop offset=".92" stop-color="#777"/><stop offset="1" stop-color="black"/>
+        </linearGradient>
+        <linearGradient id="fade">
+          <stop stop-color="black"/><stop offset=".16" stop-color="white"/>
+          <stop offset=".9" stop-color="white"/><stop offset="1" stop-color="black"/>
+        </linearGradient>
+        <mask id="edge"><path fill="url(#fade)" d="M0 0H520V380H0z"/></mask>
+        <mask id="base"><path fill="url(#mist)" d="M0 0H520V380H0z"/></mask>
+        <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+          <circle cx="1" cy="1" r=".76" fill="#72958e"/>
+        </pattern>
+      </defs>
+      <circle cx="270" cy="189" r="172" fill="url(#grid)" opacity=".48"/>
+      <circle cx="319" cy="119" r="66" fill="url(#sun)"/>
+      <g mask="url(#edge)">
+        <g id="ridges" mask="url(#base)">
+          <path fill="#b1c9be" d="M0 238Q99 200 157 195T275 165T385 164T520 154V380H0Z"/>
+          <path fill="#76a59a" d="M0 184 Q100 110 239 219T520 184V380H0Z"/>
+          <path fill="#266765" d="M0 272Q170 238 282 178T520 210V380H0Z"/>
+          <path fill="#133e43" d="M0 242Q120 174 240 254T520 250V380H0Z"/>
+        </g>
+      </g>
+    </svg>
+  </section>
+  <section aria-labelledby="research">
+    <div class="section-title">
+      <h2 id="research"><span lang="en">Research interests</span><span lang="zh-Hans">研究兴趣</span></h2>
+    </div>
+    <div class="interests">
+      <article>
+        <svg class="symbol" viewBox="0 0 54 44" aria-hidden="true">
+          <path d="m3 15 22-11 22 11-22 11zM3 22l22 11 22-11M3 29l22 11 22-11"/>
+          <circle class="highlight" cx="25" cy="15" r="4"/>
+        </svg>
+        <h3><span lang="en">Image editing</span><span lang="zh-Hans">图像编辑</span></h3>
+        <p lang="en">How can a text instruction change one detail in an image and leave the rest untouched?</p>
+        <p lang="zh-Hans">怎样让模型按照文字指令只修改图中的一个细节，同时保留其余内容？</p>
+      </article>
+      <article>
+        <svg class="symbol" viewBox="0 0 54 44" aria-hidden="true">
+          <path d="M15 12V7h33v23h-5M9 18v-5h33v23h-5M3 19h33v22H3z"/>
+          <path class="highlight" d="M16 24.5v11L26 30z"/>
+        </svg>
+        <h3><span lang="en">Video generation</span><span lang="zh-Hans">视频生成</span></h3>
+        <p lang="en">What helps a character move naturally without losing distinctive features from frame to frame?</p>
+        <p lang="zh-Hans">怎样让角色的动作自然流畅，同时让每一帧都保留角色独有的特征？</p>
+      </article>
+      <article>
+        <svg class="symbol" viewBox="0 0 54 44" aria-hidden="true">
+          <circle cx="20" cy="22" r="16"/><circle cx="32" cy="22" r="16"/>
+          <circle class="highlight" cx="26" cy="22" r="4"/>
+        </svg>
+        <h3><span lang="en">Model evaluation</span><span lang="zh-Hans">模型评估</span></h3>
+        <p lang="en">When do automatic measures of visual similarity agree with how people judge two images?</p>
+        <p lang="zh-Hans">在什么情况下，衡量图像相似度的自动指标会和人的直观判断一致？</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>© Shengzhuang Li</footer>
+<script>
+    const language = document.querySelector('.language');
+    language.hidden = false;
+    for (const button of language.querySelectorAll('button')) {
+      button.addEventListener('click', () => {
+        document.documentElement.lang = button.dataset.locale;
+        for (const option of language.querySelectorAll('button')) {
+          option.setAttribute('aria-pressed', option === button);
+        }
+      });
+    }
+
+    // Draw the landscape as a series of contour lines. No remote assets or tracking.
+    const ridges = document.getElementById('ridges');
+    const {exp, sin, cos, pow} = Math;
+    const hill = (x, center, width) => exp(-(((x-center)/width)**2));
+    const layers = [
+      ['#c2d2c8', x => 226 - 74*hill(x,202,68) - 83*hill(x,408,84) + 4*sin(x/12)],
+      ['#94b3aa', x => 240 - 108*hill(x,101,94) - 42*hill(x,270,52) - 49*hill(x,465,64)],
+      ['#568e88', x => 265 - 68*hill(x,189,86) - 105*hill(x,445,110) + 7*sin(x/25)],
+      ['#216663', x => 292 - 135*hill(x,340,91) - 52*hill(x,478,89) - 62*hill(x,72,84)],
+      ['#103e44', x => 329 - 115*hill(x,116,121) - 40*hill(x,350,105) + 8*sin(x/44)],
+      ['#0d3038', x => 371 - 114*hill(x,437,133) - 47*hill(x,231,118)]
+    ];
+    const trace = (f,t,i) => {
+      let path = '';
+      for (let x=0;x<=520;x+=3.25) {
+        const u=x+52*t*sin(i*2+.5)+18*t*sin(x/63+i);
+        const y=f(u)+t*(400-f(u)) + (1-t)*(3*sin(u/15+i+4*t)+1.5*cos(u/8+2*t));
+        path += (x === 0 ? 'M' : ' ') + x + ' ' + y.toFixed(1);
+      }
+      return path;
+    };
+    ridges.innerHTML = layers.map(([ink, profile],i) => {
+      let lines='';
+      for (let j=1; j<=36; j++) lines+=trace(profile,pow(j/38,1.14),i);
+      return '<path fill="'+ink+'" d="'+trace(profile,0,i)+'V400H0Z"/>' +
+        '<path d="'+lines+'" fill="none" stroke="#fcfbf5" stroke-width=".85" opacity=".72"/>';
+    }).join('');
+</script>
+</body>
+</html>
